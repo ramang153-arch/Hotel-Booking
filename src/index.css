@@ -1,0 +1,47 @@
+body {
+  font-family: Arial;
+  background: #f5f5f5;
+}
+
+.navbar {
+  background: #1e90ff;
+  padding: 15px;
+  color: white;
+}
+
+.navbar a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.container {
+  padding: 20px;
+}
+
+.hotel-grid {
+  display: flex;
+  gap: 20px;
+}
+
+.hotel-card {
+  background: white;
+  padding: 15px;
+  width: 250px;
+  border-radius: 8px;
+}
+
+.hotel-card img {
+  width: 100%;
+}
+
+.booking-form input,
+.booking-form button {
+  display: block;
+  margin: 10px 0;
+  padding: 8px;
+}
+
+.success {
+  color: green;
+}
